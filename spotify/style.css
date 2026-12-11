@@ -4,8 +4,29 @@
 
 body {
     background-color: black;
-    margin: 0;
-    padding: 40px;
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 50px;
+    padding: 20px;
+}
+.background-glow{
+    position: fixed;
+    width: 600px;
+    height: 700px;
+    top:360px;
+    right: -260px;
+    transform: translate(-60%,-50%);
+    
+    background: radial-gradient(
+        ellipse,
+        rgba(0,255,100,0.4)0%,
+        rgba(0,255,100,0.15)40%,
+        transparent 90%
+    );
+    filter: blur(50px);
+    pointer-events: none;
+    z-index: 0;
 }
 
 .container {
@@ -15,16 +36,73 @@ body {
 }
 
 .logo {
-    width: 260px;
-    height: 81px;
+    width: 184px;
+    height: 58px;
+    position: fixed;
+    top:19px;
+    left: 178px;
 }
 
 .button {
-    width: 260px;
-    height: 81px;
+    width: 180px;
+    height: 40px;
     cursor: pointer;
+    position: fixed;
+    top:28px;
+    right: 133px;
 }
 
+.google {
+    width: 200px;
+    height: 71px;
+    position: fixed;
+    bottom: 129px;
+    left: 177px;
+}
+.appstore {
+    width: 200px;
+    height: 60px;
+    position: fixed;
+    bottom: 134px;
+    left: 400px;
+}
+
+.UI {
+   width: 500px;
+    height: 472px;
+    position: fixed;
+    top:123px;
+    right:135px;
+
+}
+.Download{
+    color: white;
+    position: fixed;
+    letter-spacing:9.5px;
+    height:20px;
+    width: 20px;
+    top:80px;
+    left: 177px;
+    font-size: 74px;
+    font-family: "Inter", Arial, sans-serif;
+}
+.device{
+    color: white;
+    font-family: "Inter", Arial, sans-serif;
+    position: fixed;
+    letter-spacing:4px;
+    font-weight: 300;
+    top: 316px;
+    left: 178px;
+    font-size: 24px;
+    
+}
 .button:hover {
+    transform: scale(1.05);
+}
+.appstore:hover {
+    transform: scale(1.05);
+}
+.google:hover {
     transform: scale(1.05);
 }
